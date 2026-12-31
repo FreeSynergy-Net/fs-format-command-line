@@ -1,7 +1,7 @@
 # Copy to <library repo>/.github/workflows/release.yml (pure library: no binaries, no packages, no signature).
 # Every tag vX.Y.Z creates a GitHub Pre-release whose notes are the section `## X.Y.Z` (or `## <name> X.Y.Z`) of CHANGELOG.md.
 # The run fails (before anything is created) unless tag = Cargo workspace version = non-empty CHANGELOG section.
-# Pin to a full commit SHA of a reviewed state of fs-release (NOT @main); the SHA must contain library mode (bundle 0.0.8 or later).
+# Pin to a full commit SHA of a reviewed state of fs-tool-release (NOT @main); the SHA must contain library mode (bundle 0.0.8 or later).
 name: release
 on:
   push:
